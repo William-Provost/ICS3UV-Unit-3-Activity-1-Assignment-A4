@@ -10,7 +10,7 @@ const NUM1: number = 56.9;
 const NUM2: number = 89.7;
 const NUM3: number = 90.2;
 
-// INPUT - none
+// INPUT -none
 
 // PROCESS
 // calculate the average

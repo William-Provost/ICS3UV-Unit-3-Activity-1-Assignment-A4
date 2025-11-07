@@ -15,7 +15,7 @@ func main() {
 	const NUM2 float64 = 89.7
 	const NUM3 float64 = 90.2
 
-	// INPUT - none
+	// INPUT -none
 
 	// PROCESS
 	// calculate the average
